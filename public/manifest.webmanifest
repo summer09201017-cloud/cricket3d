@@ -3,6 +3,7 @@
   "short_name": "3D板球",
   "start_url": "./",
   "display": "standalone",
+  "orientation": "landscape",
   "background_color": "#0c1322",
   "theme_color": "#12321f",
   "icons": [
