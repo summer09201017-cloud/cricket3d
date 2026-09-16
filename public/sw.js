@@ -1,5 +1,5 @@
 // 簡易 SW:code network-first、其餘 cache-first
-const CACHE = "cricket3d-nf3";
+const CACHE = "cricket3d-nf4";
 self.addEventListener("install", (e) => { self.skipWaiting(); });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))));
